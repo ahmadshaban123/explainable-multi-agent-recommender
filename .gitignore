@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# MovieLens licence: research use only, no redistribution -> never commit the data
+data/
+
+# Local model caches
+.cache/
+
+# MLflow store holds absolute paths; rebuild it with `python -m recommender.run32m experiment --rebuild-mlflow`
+results/main_ml32m/mlflow/
+mlruns/
+.gradio/
